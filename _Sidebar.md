@@ -17,5 +17,10 @@
 * [[Web-Install]]
 * [[Web-Start]]
 
+### 💻 System Subcommands
+* [[Sys-Size]]
+* [[Sys-Clean-My-Mac]]
+
 ### 🛠 Other
 * [[Remote-Scripts-Utils-GenQR]]
+
